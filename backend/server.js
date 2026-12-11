@@ -33,10 +33,12 @@ const dashboardRoutes = require("./routes/dashboard");
 const reportRoutes = require("./routes/reports");
 
 const app = express();
+app.get("/", (req,res) => res.redirect("/index.html"));
+if (process.env.RAILWAY_ENVIRONMENT) app.set("trust proxy", 1);
 
 const PORT = Number(process.env.PORT || 3000);
 
-const HOST = "127.0.0.1";
+const HOST = process.env.HOST || "127.0.0.1";
 
 app.disable("x-powered-by");
 
@@ -74,7 +76,7 @@ app.use("/api", (req, res, next) => {
 
 });
 
-app.get("/", (req, res) => {
+app.get("/api", (req, res) => {
 
     res.json({
 

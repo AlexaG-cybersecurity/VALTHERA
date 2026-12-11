@@ -3,7 +3,7 @@ const { DatabaseSync } = require("node:sqlite");
 const path = require("node:path");
 
 const db = new DatabaseSync(
-    path.join(__dirname, "valthera.db")
+    process.env.DB_PATH || path.join(__dirname, "valthera.db")
 );
 
 db.exec(`
