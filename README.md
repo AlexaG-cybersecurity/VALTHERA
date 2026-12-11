@@ -143,3 +143,48 @@ A local run on 11 December 2026 reported **170 passed, 0 failed** automated chec
 ## Status
 
 Local portfolio prototype. Public HTTPS deployment is a separate pending milestone. Customer portal, real MFA, full legacy data migration, server-side logout revocation and comprehensive write-path/mobile testing are not complete. Do not deploy as a real financial service.
+## Platform Preview
+
+Screenshots from the deployed synthetic demo and earlier local verification. All financial records are fictional.
+
+### Executive Dashboard (cloud demo)
+
+![Executive Dashboard (cloud demo)](docs/screenshots/dashboard.png)
+
+### Incident Management (local test)
+
+![Incident Management (local test)](docs/screenshots/incidents.png)
+
+### Fraud Detection (local test)
+
+![Fraud Detection (local test)](docs/screenshots/fraud.png)
+
+### Financial Analytics (local test)
+
+![Financial Analytics (local test)](docs/screenshots/analytics.png)
+
+### Audit Logs (local test)
+
+![Audit Logs (local test)](docs/screenshots/audit.png)
+
+### Digital Banking (local test)
+
+![Digital Banking (local test)](docs/screenshots/banking.png)
+
+### Red & Blue Team (local test)
+
+![Red & Blue Team (local test)](docs/screenshots/operations.png)
+
+### Enterprise Risk Management (local test)
+
+![Enterprise Risk Management (local test)](docs/screenshots/risk.png)
+
+### Reports & Export (local test)
+
+![Reports & Export (local test)](docs/screenshots/reports.png)
+
+### Automated checks (local test)
+
+![Automated checks (local test)](docs/screenshots/testing.png)
+
+
