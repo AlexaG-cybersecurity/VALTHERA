@@ -1,3 +1,78 @@
+
+<div align="center">
+
+# V A L T H E R A
+
+### Power. Precision. Protection.
+
+Cybersecurity · Financial Intelligence · Enterprise Risk Management
+
+![Node.js](https://img.shields.io/badge/Node.js-Backend-339933)
+![SQLite](https://img.shields.io/badge/SQLite-Database-003B57)
+![Security](https://img.shields.io/badge/Security-JWT%20%26%20RBAC-801D32)
+![Tests](https://img.shields.io/badge/Tests-170%20Passed-238636)
+![Deployment](https://img.shields.io/badge/Deployment-Railway-17151F)
+
+[Explore Live Platform](https://valthera-production.up.railway.app)
+
+</div>
+
+---
+
+## Project Overview
+
+VALTHERA is an educational full-stack cybersecurity and financial intelligence platform designed to simulate enterprise security operations and financial risk management.
+
+## Core Modules
+
+| Module | Functionality |
+|---|---|
+| Dashboard | Executive security intelligence |
+| Incidents | Incident lifecycle management |
+| Fraud Detection | Transaction risk assessment |
+| Financial Analytics | Financial exposure analysis |
+| Audit Logs | Centralized activity monitoring |
+| Digital Banking | Simulated financial operations |
+| Red & Blue Team | Controlled security simulations |
+| Risk Management | Enterprise risk assessment |
+| Reports & Export | Management reporting |
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[Web Browser] --> B[HTTPS - Railway]
+    B --> C[Node.js / Express]
+    C --> D[JWT Authentication]
+    D --> E[Role-Based Access Control]
+    E --> F[REST API Modules]
+    F --> G[SQLite Database]
+    G --> H[Persistent Cloud Volume]
+```
+
+## Security & Testing
+
+- JWT-based authentication
+- Role-based access control
+- Password hashing with bcrypt
+- Centralized audit logging
+- Parameterized database queries
+- API rate limiting
+- Restricted portfolio viewer access
+
+### Automated Test Results
+
+170 passed / 0 failed
+
+The automated test suite primarily verifies read-access permissions, role identity, API protection and database integrity. It does not constitute a complete penetration test.
+
+## Disclaimer
+
+VALTHERA is an educational portfolio project. All financial records, customer identities and security scenarios are fictional. No real banking transactions or external cyberattacks are performed.
+
+## Author
+
+Alexandra Georgieva
 # VALTHERA
 
 **Power. Precision. Protection.**
