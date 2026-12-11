@@ -1,0 +1,381 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Audit Logs | VALTHERA</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="platform.css">
+
+    <script defer src="session.js"></script>
+<script defer src="audit.js"></script>
+</head>
+
+<body class="platform-body module-audit">
+
+    <div class="platform-topbar">
+
+        <div class="head-brand">
+            <a href="dashboard.html">VALTHERA</a>
+            <span>Intelligence &amp; Financial Crime Operations</span>
+        </div>
+
+        <div class="head-tools">
+
+            <form action="dashboard.html" class="global-search">
+
+                <input type="search"
+                       name="q"
+                       aria-label="Search records"
+                       placeholder="Search cases, transactions...">
+
+            </form>
+
+            <span class="demo-tag">DEMO</span>
+            <span class="avatar">VA</span>
+            <span>Authenticated User</span>
+
+        </div>
+
+    </div>
+
+    <aside class="sidebar">
+
+        <p class="sidebar-label">WORKSPACE</p>
+
+        <nav class="platform-nav">
+<a href="dashboard.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 3h7v7H3z M14 3h7v7H3z M3 14h7v7H3z M14 14h7v7H14z"/>
+                </svg>
+                <span>Dashboard</span>
+            </a>
+<a href="incidents.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 3 2 21h20z M12 9v5 M12 17v1"/>
+                </svg>
+                <span>Incidents</span>
+            </a>
+<a href="fraud.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 7h18v13H3z M3 11h18"/>
+                </svg>
+                <span>Fraud Detection</span>
+            </a>
+<a href="analytics.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 20V4 M3 20h18 M7 15l4-5 4 3 6-7"/>
+                </svg>
+                <span>Financial Analytics</span>
+            </a>
+<a href="audit.html" class="active" aria-current="page">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M5 3h14v18H5z M8 8h8 M8 12h8 M8 16h6"/>
+                </svg>
+                <span>Audit Logs</span>
+            </a>
+<a href="banking.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 9 12 3l9 6 M5 10v9 M10 10v9 M14 10v9 M19 10v9 M2 21h20"/>
+                </svg>
+                <span>Digital Banking</span>
+            </a>
+<a href="operations.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 3 21 7v5c0 5-9 9-9 9S3 17 3 12V7z M8 12l3 3 5-6"/>
+                </svg>
+                <span>Red / Blue Team</span>
+            </a>
+<a href="risk.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 3h18v18H3z M9 3v18 M15 3v18 M3 9h18 M3 15h18"/>
+                </svg>
+                <span>Risk Management</span>
+            </a>
+<a href="reports.html">
+    <svg width="20" height="20" viewBox="0 0 24 24"
+         fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M5 3h10l4 4v14H5z M15 3v5h4 M8 12h8 M8 16h8"/>
+    </svg>
+    <span>Reports &amp; Export</span>
+</a>
+</nav>
+
+        <div class="sidebar-bottom">
+
+            <p class="system-status">
+                SECURE SIMULATION
+            </p>
+
+            <a class="exit-button" href="../index.html">
+                Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+    <main class="platform-main">
+
+        <div class="dashboard-content">
+
+            <span class="subtitle">
+                SECURITY GOVERNANCE / AUDIT TRAIL
+            </span>
+
+            <h1>Audit Logs</h1>
+
+            <p class="dashboard-description">
+                Centralized security, financial and risk management audit records.
+            </p>
+
+            <div class="overview-grid"
+                 style="grid-template-columns:repeat(auto-fit,minmax(210px,1fr))">
+
+                <article class="overview-card">
+
+                    <div class="metric-icon">
+                        <svg width="20" height="20"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.5">
+                            <path d="M5 3h14v18H5z M8 8h8 M8 12h8 M8 16h6"/>
+                        </svg>
+                    </div>
+
+                    <p>Recorded Events</p>
+                    <h2 id="total">0</h2>
+                    <span>All recorded events</span>
+
+                </article>
+
+                <article class="overview-card">
+
+                    <div class="metric-icon">
+                        <svg width="20" height="20"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.5">
+                            <path d="M12 3 2 21h20z M12 9v5 M12 17v1"/>
+                        </svg>
+                    </div>
+
+                    <p>Incident Actions</p>
+                    <h2 id="incident">0</h2>
+                    <span>Incident management records</span>
+
+                </article>
+
+                <article class="overview-card">
+
+                    <div class="metric-icon">
+                        <svg width="20" height="20"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.5">
+                            <path d="M3 7h18v13H3z M3 11h18"/>
+                        </svg>
+                    </div>
+
+                    <p>Fraud Actions</p>
+                    <h2 id="fraud">0</h2>
+                    <span>Financial security records</span>
+
+                </article>
+
+                <article class="overview-card">
+
+                    <div class="metric-icon">
+                        <svg width="20" height="20"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.5">
+                            <path d="M3 9 12 3l9 6 M5 10v9 M10 10v9 M14 10v9 M19 10v9 M2 21h20"/>
+                        </svg>
+                    </div>
+
+                    <p>Banking Actions</p>
+                    <h2 id="banking">0</h2>
+                    <span>Banking activity records</span>
+
+                </article>
+
+                <article class="overview-card">
+
+                    <div class="metric-icon">
+                        <svg width="20" height="20"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.5">
+                            <path d="M12 3 21 7v5c0 5-9 9-9 9S3 17 3 12V7z M8 12l3 3 5-6"/>
+                        </svg>
+                    </div>
+
+                    <p>Security Actions</p>
+                    <h2 id="operations">0</h2>
+                    <span>Red and Blue Team records</span>
+
+                </article>
+
+                <article class="overview-card">
+
+                    <div class="metric-icon">
+                        <svg width="20" height="20"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.5">
+                            <path d="M3 3h18v18H3z M9 3v18 M15 3v18 M3 9h18 M3 15h18"/>
+                        </svg>
+                    </div>
+
+                    <p>Risk Actions</p>
+                    <h2 id="risk">0</h2>
+                    <span>Risk and budget records</span>
+
+                </article>
+
+                <article class="overview-card danger-tile">
+
+                    <div class="metric-icon">
+                        <svg width="20" height="20"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.5">
+                            <circle cx="12" cy="12" r="9"/>
+                            <path d="M6 6l12 12"/>
+                        </svg>
+                    </div>
+
+                    <p>Access Denials</p>
+                    <h2 id="denials">0</h2>
+                    <span>Recorded permission violations</span>
+
+                </article>
+
+            </div>
+
+            <section class="platform-panel">
+
+                <h3>System Activity Audit</h3>
+
+                <div style="padding:14px;
+                            display:flex;
+                            gap:12px;
+                            flex-wrap:wrap;
+                            align-items:end;">
+
+                    <label style="flex:2;min-width:180px">
+
+                        Search Events
+
+                        <input type="search"
+                               id="audit-search"
+                               placeholder="ID, role, action..."
+                               style="width:100%">
+
+                    </label>
+
+                    <label>
+
+                        Module
+
+                        <select id="audit-module">
+
+                            <option value="">All Modules</option>
+
+                            <option>Incidents</option>
+
+                            <option>Fraud Detection</option>
+
+                            <option>Digital Banking</option>
+
+                            <option>Red / Blue Team</option>
+
+                            <option>Risk Management</option>
+
+                        </select>
+
+                    </label>
+
+                    <label>
+
+                        Event Type
+
+                        <select id="audit-type">
+
+                            <option value="">All Events</option>
+
+                            <option value="denied">Access Denied</option>
+
+                            <option value="other">Other Events</option>
+
+                        </select>
+
+                    </label>
+
+                    <button id="audit-export" type="button">
+                        Export CSV
+                    </button>
+
+                </div>
+
+                <p id="audit-status"
+                   role="status"
+                   style="padding:0 14px">
+                </p>
+
+                <div class="table-scroll">
+
+                    <table class="ops-table">
+
+                        <thead>
+
+                            <tr>
+                                <th>Time</th>
+                                <th>Role</th>
+                                <th>Module</th>
+                                <th>Action</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="audit-rows"></tbody>
+
+                    </table>
+
+                </div>
+
+                <p style="padding:14px">
+
+                    Local demonstration records only.
+                    Roles are simulated; logs are not tamper-proof.
+                    Older timestamps may not sort reliably across locales.
+
+                </p>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Financial Analytics | VALTHERA</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="platform.css">
+
+    <script defer src="session.js"></script>
+<script defer src="analytics.js"></script>
+</head>
+
+<body class="platform-body module-analytics">
+
+    <div class="platform-topbar">
+
+        <div class="head-brand">
+            <a href="dashboard.html">VALTHERA</a>
+            <span>Intelligence & Financial Crime Operations</span>
+        </div>
+
+        <div class="head-tools">
+
+            <form action="dashboard.html" class="global-search">
+                <input type="search"
+                       name="q"
+                       aria-label="Search records"
+                       placeholder="Search cases, transactions...">
+            </form>
+
+            <span class="demo-tag">DEMO</span>
+            <span class="avatar">VA</span>
+            <span>Authenticated User</span>
+
+        </div>
+    </div>
+
+    <aside class="sidebar">
+
+        <p class="sidebar-label">WORKSPACE</p>
+
+        <nav class="platform-nav">
+<a href="dashboard.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/>
+                </svg>
+                <span>Dashboard</span>
+            </a>
+<a href="incidents.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 3 2 21h20z M12 9v5 M12 17v1"/>
+                </svg>
+                <span>Incidents</span>
+            </a>
+<a href="fraud.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 7h18v13H3z M3 11h18"/>
+                </svg>
+                <span>Fraud Detection</span>
+            </a>
+<a href="analytics.html" class="active" aria-current="page">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 20V4 M3 20h18 M7 15l4-5 4 3 6-7"/>
+                </svg>
+                <span>Financial Analytics</span>
+            </a>
+<a href="audit.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M5 3h14v18H5z M8 8h8 M8 12h8 M8 16h6"/>
+                </svg>
+                <span>Audit Logs</span>
+            </a>
+<a href="banking.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 9 12 3l9 6 M5 10v9 M10 10v9 M14 10v9 M19 10v9 M2 21h20"/>
+                </svg>
+                <span>Digital Banking</span>
+            </a>
+<a href="operations.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 3 21 7v5c0 5-9 9-9 9S3 17 3 12V7z M8 12l3 3 5-6"/>
+                </svg>
+                <span>Red / Blue Team</span>
+            </a>
+<a href="risk.html">
+    <svg width="20" height="20" viewBox="0 0 24 24"
+         fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M3 3h18v18H3z M9 3v18 M15 3v18 M3 9h18 M3 15h18"/>
+    </svg>
+    <span>Risk Management</span>
+</a>
+<a href="reports.html">
+    <svg width="20" height="20" viewBox="0 0 24 24"
+         fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M5 3h10l4 4v14H5z M15 3v5h4 M8 12h8 M8 16h8"/>
+    </svg>
+    <span>Reports &amp; Export</span>
+</a>
+</nav>
+
+
+
+        <div class="sidebar-bottom">
+            <p class="system-status">SECURE SIMULATION</p>
+
+            <a class="exit-button" href="../index.html">
+                Logout
+            </a>
+        </div>
+
+    </aside>
+
+    <main class="platform-main">
+
+        <div class="dashboard-content">
+
+            <span class="subtitle">
+                FINANCIAL INTELLIGENCE / ANALYTICS
+            </span>
+
+            <h1>Financial Analytics</h1>
+
+            <p class="dashboard-description">
+                Recorded demonstration transactions · EUR ·
+                <span id="analytics-status">Loading</span>
+            </p>
+
+            <div class="overview-grid">
+
+                <article class="overview-card">
+                    <p>Total Transaction Volume</p>
+                    <h2 id="volume">—</h2>
+                    <span>All analyzed transactions</span>
+                </article>
+
+                <article class="overview-card">
+                    <p>Blocked Funds</p>
+                    <h2 id="blocked">—</h2>
+                    <span>Currently blocked</span>
+                </article>
+
+                <article class="overview-card">
+                    <p>Released Funds</p>
+                    <h2 id="released">—</h2>
+                    <span>After verification</span>
+                </article>
+
+                <article class="overview-card">
+                    <p>Suspicious Transaction Rate</p>
+                    <h2 id="rate">—</h2>
+                    <span>Original score ≥ 30</span>
+                </article>
+
+                <article class="overview-card">
+                    <p>Average Risk Score</p>
+                    <h2 id="average">—</h2>
+                    <span>Out of 100</span>
+                </article>
+
+                <article class="overview-card">
+                    <p>Financial Exposure</p>
+                    <h2 id="exposure">—</h2>
+                    <span>Blocked + on hold</span>
+                </article>
+
+            </div>
+
+            <div class="ops-grid">
+
+                <section class="platform-panel">
+
+                    <h3>Transaction Volume by Status</h3>
+
+                    <div id="volume-chart"></div>
+
+                </section>
+
+                <section class="platform-panel">
+
+                    <h3>Risk Distribution</h3>
+
+                    <div class="donut"
+                         id="risk-chart"
+                         style="background: #333">
+
+                        <span id="risk-total">0</span>
+
+                    </div>
+
+                    <div class="legend" id="risk-legend"></div>
+
+                </section>
+
+                <section class="platform-panel">
+
+                    <h3>Financial Reporting</h3>
+
+                    <div class="table-scroll">
+
+                        <table class="ops-table">
+
+                            <thead>
+                                <tr>
+                                    <th>Metric</th>
+                                    <th>Value</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="financial-report"></tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+            <section class="platform-panel">
+
+                <h3>Transaction Register</h3>
+
+                <div class="table-scroll">
+
+                    <table class="ops-table">
+
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Amount</th>
+                                <th>Risk Score</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="analytics-transactions"></tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+            <p class="form-notice">
+                Simulation only. Exposure is not a confirmed loss.
+                Released funds are not proof of prevented fraud.
+            </p>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

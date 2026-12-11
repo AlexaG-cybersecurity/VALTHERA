@@ -1,0 +1,581 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Risk Management | VALTHERA</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="platform.css">
+    <link rel="stylesheet" href="risk.css">
+    <script defer src="session.js"></script>
+<script defer src="risk.js"></script>
+</head>
+
+<body class="platform-body module-risk">
+
+<div class="platform-topbar">
+
+    <div class="head-brand">
+        <a href="dashboard.html">VALTHERA</a>
+        <span>Intelligence &amp; Financial Crime Operations</span>
+    </div>
+
+    <div class="head-tools">
+
+        <form action="dashboard.html" class="global-search">
+            <input type="search" name="q"
+                   aria-label="Search records"
+                   placeholder="Search cases, transactions...">
+        </form>
+
+        <span class="demo-tag">DEMO</span>
+        <span class="avatar">VA</span>
+        <span>Authenticated User</span>
+
+    </div>
+
+</div>
+
+<aside class="sidebar">
+
+    <p class="sidebar-label">WORKSPACE</p>
+
+    <nav class="platform-nav">
+<a href="dashboard.html">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/>
+            </svg>
+            <span>Dashboard</span>
+        </a>
+<a href="incidents.html">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 3 2 21h20z M12 9v5 M12 17v1"/>
+            </svg>
+            <span>Incidents</span>
+        </a>
+<a href="fraud.html">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 7h18v13H3z M3 11h18"/>
+            </svg>
+            <span>Fraud Detection</span>
+        </a>
+<a href="analytics.html">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 20V4 M3 20h18 M7 15l4-5 4 3 6-7"/>
+            </svg>
+            <span>Financial Analytics</span>
+        </a>
+<a href="audit.html">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M5 3h14v18H5z M8 8h8 M8 12h8 M8 16h6"/>
+            </svg>
+            <span>Audit Logs</span>
+        </a>
+<a href="banking.html">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 9 12 3l9 6 M5 10v9 M10 10v9 M14 10v9 M19 10v9 M2 21h20"/>
+            </svg>
+            <span>Digital Banking</span>
+        </a>
+<a href="operations.html">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 3 21 7v5c0 5-9 9-9 9S3 17 3 12V7z M8 12l3 3 5-6"/>
+            </svg>
+            <span>Red / Blue Team</span>
+        </a>
+<a href="risk.html" class="active" aria-current="page">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 3h18v18H3z M9 3v18 M15 3v18 M3 9h18 M3 15h18"/>
+            </svg>
+            <span>Risk Management</span>
+        </a>
+<a href="reports.html">
+    <svg width="20" height="20" viewBox="0 0 24 24"
+         fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M5 3h10l4 4v14H5z M15 3v5h4 M8 12h8 M8 16h8"/>
+    </svg>
+    <span>Reports &amp; Export</span>
+</a>
+</nav>
+
+    <div class="sidebar-bottom">
+        <p class="system-status">SECURE SIMULATION</p>
+        <a class="exit-button" href="../index.html">Logout</a>
+    </div>
+
+</aside>
+
+<main class="platform-main">
+
+    <div class="dashboard-content">
+
+        <div class="page-heading">
+
+            <div>
+                <span class="subtitle">
+                    GOVERNANCE / RISK &amp; COMPLIANCE
+                </span>
+                <h1>Enterprise Risk Management</h1>
+            </div>
+
+            <span class="period">Enterprise Risk Intelligence</span>
+
+        </div>
+
+        <p class="dashboard-description">
+            Risk identification, assessment, treatment and financial planning.
+        </p>
+
+        <div class="overview-grid">
+
+            <article class="overview-card">
+                <p>Identified Risks</p>
+                <h2 id="total-risks">0</h2>
+                <span>Enterprise risk register</span>
+            </article>
+
+            <article class="overview-card danger-tile">
+                <p>Critical Risks</p>
+                <h2 id="critical-risks">0</h2>
+                <span>Current critical exposure</span>
+            </article>
+
+            <article class="overview-card success-tile">
+                <p>Mitigated Risks</p>
+                <h2 id="mitigated-risks">0</h2>
+                <span>Implemented risk treatments</span>
+            </article>
+
+            <article class="overview-card">
+                <p>Risk Exposure</p>
+                <h2 id="overall-risk">NONE</h2>
+                <span>Highest current risk level</span>
+            </article>
+
+        </div>
+
+        <div id="risk-message" class="risk-message" role="status">
+            Risk management system ready.
+        </div>
+
+        <div class="risk-workspace">
+
+            <section class="platform-panel">
+
+                <h3>Register New Risk</h3>
+
+                <form id="risk-form" class="risk-form">
+
+                    <label>
+                        Source Incident
+
+                        <select id="incident-source">
+                            <option value="">
+                                Manual risk registration
+                            </option>
+                        </select>
+                    </label>
+
+                    <button id="import-incident"
+                            class="risk-button"
+                            type="button">
+                        Import Incident
+                    </button>
+
+                    <p id="incident-link-status" class="form-notice">
+                        No incident linked.
+                    </p>
+
+                    <label>
+                        Risk Title
+
+                        <input type="text"
+                               id="risk-title"
+                               maxlength="120"
+                               placeholder="Enter risk title"
+                               required>
+                    </label>
+
+                    <label>
+                        Risk Category
+
+                        <select id="risk-category">
+                            <option>Cybersecurity</option>
+                            <option>Financial</option>
+                            <option>Operational</option>
+                            <option>Compliance</option>
+                            <option>Reputational</option>
+                            <option>Third Party</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Risk Owner
+
+                        <select id="risk-owner">
+                            <option>Chief Information Security Officer</option>
+                            <option>Security Manager</option>
+                            <option>Financial Director</option>
+                            <option>IT Manager</option>
+                            <option>Compliance Officer</option>
+                            <option>Risk Manager</option>
+                        </select>
+                    </label>
+
+                    <div class="risk-field-grid">
+
+                        <label>
+                            Likelihood
+
+                            <select id="risk-likelihood">
+                                <option value="1">1 - Rare</option>
+                                <option value="2">2 - Unlikely</option>
+                                <option value="3" selected>3 - Possible</option>
+                                <option value="4">4 - Likely</option>
+                                <option value="5">5 - Almost Certain</option>
+                            </select>
+                        </label>
+
+                        <label>
+                            Impact
+
+                            <select id="risk-impact">
+                                <option value="1">1 - Insignificant</option>
+                                <option value="2">2 - Minor</option>
+                                <option value="3" selected>3 - Moderate</option>
+                                <option value="4">4 - Major</option>
+                                <option value="5">5 - Severe</option>
+                            </select>
+                        </label>
+
+                    </div>
+
+                    <div class="risk-preview">
+                        <span>INHERENT RISK SCORE</span>
+                        <strong id="preview-score">9 / 25</strong>
+                        <span id="preview-level">MEDIUM</span>
+                    </div>
+
+                    <label>
+                        Risk Description
+
+                        <textarea id="risk-description"
+                                  rows="3"
+                                  maxlength="1000"
+                                  placeholder="Describe the identified risk..."
+                                  required></textarea>
+                    </label>
+
+                    <label>
+                        Proposed Treatment
+
+                        <textarea id="risk-treatment"
+                                  rows="3"
+                                  maxlength="1000"
+                                  placeholder="Describe proposed security controls..."
+                                  required></textarea>
+                    </label>
+
+                    <label>
+                        Treatment Strategy
+
+                        <select id="risk-strategy">
+                            <option>Mitigate</option>
+                            <option>Avoid</option>
+                            <option>Transfer</option>
+                            <option>Accept</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Estimated Treatment Cost (EUR)
+
+                        <input type="number"
+                               id="risk-cost"
+                               min="0"
+                               max="1000000000"
+                               step="0.01"
+                               value="0"
+                               required>
+                    </label>
+
+                    <button class="risk-button" type="submit">
+                        Register Risk
+                    </button>
+
+                </form>
+
+            </section>
+
+            <div class="risk-right-column">
+
+                <section class="platform-panel">
+
+                    <h3>Risk Assessment Matrix</h3>
+
+                    <div class="risk-matrix-container">
+
+                        <div class="matrix-axis">
+                            Likelihood / Impact
+                        </div>
+
+                        <div id="risk-matrix" class="risk-matrix"></div>
+
+                        <div class="matrix-legend">
+                            <span class="legend-low">Low</span>
+                            <span class="legend-medium">Medium</span>
+                            <span class="legend-high">High</span>
+                            <span class="legend-critical">Critical</span>
+                        </div>
+
+                        <p id="matrix-selection">
+                            Select a matrix cell to filter risks.
+                        </p>
+
+                        <button id="clear-matrix"
+                                class="risk-secondary-button"
+                                type="button">
+                            Clear Matrix Filter
+                        </button>
+
+                    </div>
+
+                </section>
+
+                <section class="platform-panel">
+
+                    <h3>Security Budget Allocation</h3>
+
+                    <div class="risk-budget">
+
+                        <div class="budget-value">
+                            <span>Allocated Budget</span>
+                            <strong id="allocated-budget">€19,500.00</strong>
+                        </div>
+
+                        <div class="budget-value">
+                            <span>Proposed Treatment Costs</span>
+                            <strong id="used-budget">€0.00</strong>
+                        </div>
+
+                        <div class="budget-value">
+                            <span>Remaining Planned Budget</span>
+                            <strong id="remaining-budget">€19,500.00</strong>
+                        </div>
+
+                        <div class="budget-track">
+                            <div id="budget-progress"></div>
+                        </div>
+
+                        <p id="budget-percent">0% allocated</p>
+
+                        <form id="budget-form" class="budget-form">
+
+                            <label>
+                                Total Security Budget (EUR)
+
+                                <input type="number"
+                                       id="budget-input"
+                                       min="0"
+                                       max="1000000000"
+                                       step="0.01"
+                                       required>
+                            </label>
+
+                            <button class="risk-button" type="submit">
+                                Update Budget
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </div>
+
+        <section class="platform-panel risk-section">
+
+            <h3>Risk Register</h3>
+
+            <div class="risk-filter">
+
+                <input type="search"
+                       id="risk-search"
+                       placeholder="Search risk, owner, category, incident...">
+
+                <select id="risk-level-filter">
+                    <option value="">All Risk Levels</option>
+                    <option>CRITICAL</option>
+                    <option>HIGH</option>
+                    <option>MEDIUM</option>
+                    <option>LOW</option>
+                </select>
+
+                <select id="risk-status-filter">
+                    <option value="">All Statuses</option>
+                    <option>OPEN</option>
+                    <option>UNDER TREATMENT</option>
+                    <option>MITIGATED</option>
+                    <option>ACCEPTED</option>
+                </select>
+
+            </div>
+
+            <div class="table-scroll">
+
+                <table class="ops-table">
+
+                    <thead>
+                        <tr>
+                            <th>Reference</th>
+                            <th>Risk</th>
+                            <th>Category</th>
+                            <th>Owner</th>
+                            <th>Inherent</th>
+                            <th>Current</th>
+                            <th>Level</th>
+                            <th>Status</th>
+                            <th>Cost</th>
+                            <th>Linked Incident</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="risk-register"></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <section class="platform-panel risk-section"
+                 id="treatment-panel" hidden>
+
+            <h3>Risk Treatment &amp; Residual Assessment</h3>
+
+            <form id="treatment-form" class="risk-form">
+
+                <div class="selected-risk-details">
+
+                    <h2 id="selected-risk-title"></h2>
+
+                    <p id="selected-risk-description"></p>
+
+                    <p id="selected-risk-treatment"></p>
+
+                    <p id="selected-risk-incident"></p>
+
+                </div>
+
+                <label>
+                    Treatment Status
+
+                    <select id="treatment-status">
+                        <option>OPEN</option>
+                        <option>UNDER TREATMENT</option>
+                        <option>MITIGATED</option>
+                        <option>ACCEPTED</option>
+                    </select>
+                </label>
+
+                <div class="risk-field-grid">
+
+                    <label>
+                        Residual Likelihood
+
+                        <select id="residual-likelihood">
+                            <option value="1">1 - Rare</option>
+                            <option value="2">2 - Unlikely</option>
+                            <option value="3">3 - Possible</option>
+                            <option value="4">4 - Likely</option>
+                            <option value="5">5 - Almost Certain</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Residual Impact
+
+                        <select id="residual-impact">
+                            <option value="1">1 - Insignificant</option>
+                            <option value="2">2 - Minor</option>
+                            <option value="3">3 - Moderate</option>
+                            <option value="4">4 - Major</option>
+                            <option value="5">5 - Severe</option>
+                        </select>
+                    </label>
+
+                </div>
+
+                <div class="risk-preview">
+                    <span>RESIDUAL RISK SCORE</span>
+                    <strong id="residual-score">0 / 25</strong>
+                    <span id="residual-level">LOW</span>
+                </div>
+
+                <label>
+                    Treatment Evidence / Notes
+
+                    <textarea id="treatment-notes"
+                              rows="3"
+                              maxlength="1000"
+                              required
+                              placeholder="Describe implemented controls or acceptance justification..."></textarea>
+                </label>
+
+                <button class="risk-button" type="submit">
+                    Save Risk Assessment
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="platform-panel risk-section">
+
+            <h3>Risk Management Activity Log</h3>
+
+            <div class="table-scroll">
+
+                <table class="ops-table">
+
+                    <thead>
+                        <tr>
+                            <th>Date &amp; Time</th>
+                            <th>Role</th>
+                            <th>Activity</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="risk-logs"></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <p class="form-notice">
+            Educational simulation only. Risk ratings and budget
+            allocations are based on demonstration assessments.
+            No real financial commitments are made.
+        </p>
+
+    </div>
+
+</main>
+
+</body>
+</html>

@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reports & Export | VALTHERA</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="platform.css">
+    <link rel="stylesheet" href="reports.css">
+
+    <script defer src="session.js"></script>
+<script defer src="reports.js"></script>
+</head>
+
+<body class="platform-body module-reports">
+
+    <div class="platform-topbar">
+
+        <div class="head-brand">
+            <a href="dashboard.html">VALTHERA</a>
+            <span>Intelligence &amp; Financial Crime Operations</span>
+        </div>
+
+        <div class="head-tools">
+
+            <form action="dashboard.html" class="global-search">
+                <input type="search" name="q"
+                       aria-label="Search records"
+                       placeholder="Search cases, transactions...">
+            </form>
+
+            <span class="demo-tag">DEMO</span>
+            <span class="avatar">VA</span>
+            <span>Authenticated User</span>
+
+        </div>
+
+    </div>
+
+    <aside class="sidebar">
+
+        <p class="sidebar-label">WORKSPACE</p>
+
+        <nav class="platform-nav">
+<a href="dashboard.html">
+                <svg viewBox="0 0 24 24">
+                    <path d="M3 3h7v7H3z M14 3h7v7H14z M3 14h7v7H3z M14 14h7v7H14z"/>
+                </svg>
+                <span>Dashboard</span>
+            </a>
+<a href="incidents.html">
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 3 2 21h20z M12 9v5 M12 17v1"/>
+                </svg>
+                <span>Incidents</span>
+            </a>
+<a href="fraud.html">
+                <svg viewBox="0 0 24 24">
+                    <path d="M3 7h18v13H3z M3 11h18"/>
+                </svg>
+                <span>Fraud Detection</span>
+            </a>
+<a href="analytics.html">
+                <svg viewBox="0 0 24 24">
+                    <path d="M3 20V4 M3 20h18 M7 15l4-5 4 3 6-7"/>
+                </svg>
+                <span>Financial Analytics</span>
+            </a>
+<a href="audit.html">
+                <svg viewBox="0 0 24 24">
+                    <path d="M5 3h14v18H5z M8 8h8 M8 12h8 M8 16h6"/>
+                </svg>
+                <span>Audit Logs</span>
+            </a>
+<a href="banking.html">
+                <svg viewBox="0 0 24 24">
+                    <path d="M3 9 12 3l9 6 M5 10v9 M10 10v9 M14 10v9 M19 10v9 M2 21h20"/>
+                </svg>
+                <span>Digital Banking</span>
+            </a>
+<a href="operations.html">
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 3 21 7v5c0 5-9 9-9 9S3 17 3 12V7z M8 12l3 3 5-6"/>
+                </svg>
+                <span>Red / Blue Team</span>
+            </a>
+<a href="risk.html">
+                <svg viewBox="0 0 24 24">
+                    <path d="M3 3h18v18H3z M9 3v18 M15 3v18 M3 9h18 M3 15h18"/>
+                </svg>
+                <span>Risk Management</span>
+            </a>
+<a href="reports.html" class="active" aria-current="page">
+                <svg viewBox="0 0 24 24">
+                    <path d="M5 3h10l4 4v14H5z M15 3v5h4 M8 12h8 M8 16h8"/>
+                </svg>
+                <span>Reports &amp; Export</span>
+            </a>
+</nav>
+
+        <div class="sidebar-bottom">
+            <p class="system-status">SECURE SIMULATION</p>
+            <a class="exit-button" href="../index.html">Logout</a>
+        </div>
+
+    </aside>
+
+    <main class="platform-main">
+
+        <div class="dashboard-content">
+
+            <span class="subtitle">
+                CORPORATE INTELLIGENCE / REPORTING
+            </span>
+
+            <h1>Reports &amp; Export Center</h1>
+
+            <p class="dashboard-description">
+                Consolidated security, financial and governance reporting.
+            </p>
+
+            <div class="report-grid">
+
+                <button class="report-card selected"
+                        data-report="executive" aria-pressed="true">
+
+                    <span class="report-number">01 / EXECUTIVE</span>
+
+                    <h2>Executive Report</h2>
+
+                    <p>Consolidated operational intelligence and enterprise performance.</p>
+
+                    <span class="report-link">Select Report →</span>
+
+                </button>
+
+                <button class="report-card"
+                        data-report="security" aria-pressed="false">
+
+                    <span class="report-number">02 / SECURITY</span>
+
+                    <h2>Security Report</h2>
+
+                    <p>Incident management, security simulations and defensive performance.</p>
+
+                    <span class="report-link">Select Report →</span>
+
+                </button>
+
+                <button class="report-card"
+                        data-report="financial" aria-pressed="false">
+
+                    <span class="report-number">03 / FINANCIAL</span>
+
+                    <h2>Financial Report</h2>
+
+                    <p>Digital banking accounts, balances and financial operations.</p>
+
+                    <span class="report-link">Select Report →</span>
+
+                </button>
+
+                <button class="report-card"
+                        data-report="fraud" aria-pressed="false">
+
+                    <span class="report-number">04 / FRAUD</span>
+
+                    <h2>Fraud Report</h2>
+
+                    <p>Suspicious transactions, financial exposure and risk assessments.</p>
+
+                    <span class="report-link">Select Report →</span>
+
+                </button>
+
+                <button class="report-card"
+                        data-report="risk" aria-pressed="false">
+
+                    <span class="report-number">05 / GOVERNANCE</span>
+
+                    <h2>Risk Assessment Report</h2>
+
+                    <p>Enterprise risks, treatment strategies and security budget allocation.</p>
+
+                    <span class="report-link">Select Report →</span>
+
+                </button>
+
+                <button class="report-card"
+                        data-report="audit" aria-pressed="false">
+
+                    <span class="report-number">06 / COMPLIANCE</span>
+
+                    <h2>Audit Report</h2>
+
+                    <p>Consolidated activity records across the operational modules.</p>
+
+                    <span class="report-link">Select Report →</span>
+
+                </button>
+
+            </div>
+
+            <section class="platform-panel report-configuration">
+
+                <h3>Report Configuration</h3>
+
+                <div class="report-form">
+
+                    <label>
+                        Selected Report
+
+                        <input type="text"
+                               id="selected-report"
+                               value="Executive Report"
+                               readonly>
+                    </label>
+
+                    <label>
+                        Prepared By
+
+                        <input type="text"
+                               id="report-author"
+                               value="VALTHERA Intelligence Division"
+                               maxlength="120">
+                    </label>
+
+                    <label>
+                        Classification
+
+                        <select id="report-classification">
+                            <option>INTERNAL</option>
+                            <option>CONFIDENTIAL - DEMO</option>
+                            <option>PUBLIC DEMONSTRATION</option>
+                        </select>
+                    </label>
+
+                    <button id="generate-report"
+                            class="report-button"
+                            type="button">
+
+                        Generate Report
+
+                    </button>
+
+                </div>
+
+                <p id="report-message" role="status">
+                    Select a report to begin.
+                </p>
+
+            </section>
+
+            <section class="platform-panel report-preview-panel">
+
+                <div class="report-toolbar">
+
+                    <h3>Report Preview</h3>
+
+                    <div class="report-export-buttons">
+
+                        <button id="export-pdf" disabled>
+                            Print / Save PDF
+                        </button>
+
+                        <button id="export-csv" disabled>
+                            Export CSV
+                        </button>
+
+                        <button id="export-json" disabled>
+                            Export JSON
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <article id="report-preview" class="report-document">
+
+                    <div class="report-placeholder">
+
+                        <span>VALTHERA</span>
+
+                        <h2>No report generated</h2>
+
+                        <p>Select a report and press Generate Report.</p>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+            <p class="form-notice">
+                Educational simulation only. All reports contain fictional
+                demonstration records. Classification labels do not enforce
+                access restrictions. Audit records are not tamper-proof.
+            </p>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

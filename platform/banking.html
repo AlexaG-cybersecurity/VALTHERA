@@ -1,0 +1,447 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Digital Banking | VALTHERA</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="platform.css">
+
+   <script defer src="session.js"></script>
+
+<script defer src="banking.js"></script>
+
+    <style>
+        .bank-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+            margin-bottom: 14px;
+        }
+
+        .bank-form {
+            padding: 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .bank-form input,
+        .bank-form select {
+            width: 100%;
+            margin-top: 5px;
+        }
+
+        .bank-button {
+            background: #801d32;
+            color: white;
+            border: 1px solid #96334a;
+            border-radius: 4px;
+            padding: 11px 18px;
+            cursor: pointer;
+        }
+
+        .bank-button:hover {
+            background: #a52b44;
+        }
+
+        .bank-status {
+            padding: 12px;
+            margin-bottom: 14px;
+            background: #222426;
+            border: 1px solid #393b3e;
+            border-radius: 4px;
+        }
+
+        .bank-active {
+            color: #71bf96;
+        }
+
+        .bank-blocked {
+            color: #e15c73;
+        }
+
+        .bank-section {
+            margin-bottom: 14px;
+        }
+
+        @media (max-width: 1000px) {
+            .bank-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body class="platform-body module-banking">
+
+    <div class="platform-topbar">
+
+        <div class="head-brand">
+            <a href="dashboard.html">VALTHERA</a>
+            <span>Intelligence &amp; Financial Crime Operations</span>
+        </div>
+
+        <div class="head-tools">
+
+            <form action="dashboard.html" class="global-search">
+                <input type="search"
+                       name="q"
+                       aria-label="Search records"
+                       placeholder="Search cases, transactions...">
+            </form>
+
+            <span class="demo-tag">DEMO</span>
+            <span class="avatar">VA</span>
+            <span>Authenticated User</span>
+
+        </div>
+
+    </div>
+
+    <aside class="sidebar">
+
+        <p class="sidebar-label">WORKSPACE</p>
+
+        <nav class="platform-nav">
+<a href="dashboard.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/>
+                </svg>
+                <span>Dashboard</span>
+            </a>
+<a href="incidents.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 3 2 21h20z M12 9v5 M12 17v1"/>
+                </svg>
+                <span>Incidents</span>
+            </a>
+<a href="fraud.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 7h18v13H3z M3 11h18"/>
+                </svg>
+                <span>Fraud Detection</span>
+            </a>
+<a href="analytics.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 20V4 M3 20h18 M7 15l4-5 4 3 6-7"/>
+                </svg>
+                <span>Financial Analytics</span>
+            </a>
+<a href="audit.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M5 3h14v18H5z M8 8h8 M8 12h8 M8 16h6"/>
+                </svg>
+                <span>Audit Logs</span>
+            </a>
+<a href="banking.html" class="active" aria-current="page">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 9 12 3l9 6 M5 10v9 M10 10v9 M14 10v9 M19 10v9 M2 21h20"/>
+                </svg>
+                <span>Digital Banking</span>
+            </a>
+<a href="operations.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 3 21 7v5c0 5-9 9-9 9S3 17 3 12V7z M8 12l3 3 5-6"/>
+                </svg>
+                <span>Red / Blue Team</span>
+            </a>
+<a href="risk.html">
+    <svg width="20" height="20" viewBox="0 0 24 24"
+         fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M3 3h18v18H3z M9 3v18 M15 3v18 M3 9h18 M3 15h18"/>
+    </svg>
+    <span>Risk Management</span>
+</a>
+<a href="reports.html">
+    <svg width="20" height="20" viewBox="0 0 24 24"
+         fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M5 3h10l4 4v14H5z M15 3v5h4 M8 12h8 M8 16h8"/>
+    </svg>
+    <span>Reports &amp; Export</span>
+</a>
+</nav>
+
+
+
+
+        <div class="sidebar-bottom">
+            <p class="system-status">SECURE SIMULATION</p>
+
+            <a class="exit-button" href="../index.html">
+                Logout
+            </a>
+        </div>
+
+    </aside>
+
+    <main class="platform-main">
+
+        <div class="dashboard-content">
+
+            <span class="subtitle">
+                FINANCIAL SERVICES / DIGITAL BANKING
+            </span>
+
+            <h1>Digital Banking</h1>
+
+            <p class="dashboard-description">
+                Account management, balances and simulated financial operations.
+            </p>
+
+            <div class="overview-grid">
+
+                <article class="overview-card">
+
+                    <p>Active Accounts</p>
+                    <h2 id="active-accounts">0</h2>
+                    <span>Operational accounts</span>
+
+                </article>
+
+                <article class="overview-card">
+
+                    <p>Total Balance</p>
+                    <h2 id="total-balance">€0.00</h2>
+                    <span>Combined customer funds</span>
+
+                </article>
+
+                <article class="overview-card">
+
+                    <p>Completed Transfers</p>
+                    <h2 id="total-transfers">0</h2>
+                    <span>Internal bank transfers</span>
+
+                </article>
+
+                <article class="overview-card">
+
+                    <p>Blocked Accounts</p>
+                    <h2 id="blocked-accounts">0</h2>
+                    <span>Restricted accounts</span>
+
+                </article>
+
+            </div>
+
+            <div id="bank-message"
+                 class="bank-status"
+                 role="status">
+
+                Banking system ready.
+
+            </div>
+
+            <div class="bank-grid">
+
+                <section class="platform-panel">
+
+                    <h3>Create Bank Account</h3>
+
+                    <form id="account-form" class="bank-form">
+
+                        <label>
+                            Customer Name
+
+                            <input type="text"
+                                   id="customer-name"
+                                   maxlength="100"
+                                   placeholder="Customer full name"
+                                   required>
+                        </label>
+
+                        <label>
+                            Account Type
+
+                            <select id="account-type">
+                                <option>Personal</option>
+                                <option>Business</option>
+                                <option>Savings</option>
+                                <option>Corporate</option>
+                            </select>
+                        </label>
+
+                        <label>
+                            Initial Balance (EUR)
+
+                            <input type="number"
+                                   id="initial-balance"
+                                   min="0"
+                                   max="1000000000"
+                                   step="0.01"
+                                   value="0"
+                                   required>
+                        </label>
+
+                        <button class="bank-button" type="submit">
+                            Create Account
+                        </button>
+
+                    </form>
+
+                </section>
+
+                <section class="platform-panel">
+
+                    <h3>Financial Operations</h3>
+
+                    <form id="operation-form" class="bank-form">
+
+                        <label>
+                            Source Account
+
+                            <select id="source-account" required>
+                            </select>
+                        </label>
+
+                        <label>
+                            Operation Type
+
+                            <select id="operation-type">
+                                <option value="DEPOSIT">Deposit</option>
+                                <option value="WITHDRAWAL">Withdrawal</option>
+                                <option value="TRANSFER">Internal Transfer</option>
+                            </select>
+                        </label>
+
+                        <label id="destination-field" hidden>
+
+                            Destination Account
+
+                            <select id="destination-account">
+                            </select>
+
+                        </label>
+
+                        <label>
+                            Amount (EUR)
+
+                            <input type="number"
+                                   id="operation-amount"
+                                   min="0.01"
+                                   max="1000000000"
+                                   step="0.01"
+                                   required>
+                        </label>
+
+                        <button class="bank-button" type="submit">
+                            Execute Operation
+                        </button>
+
+                    </form>
+
+                </section>
+
+            </div>
+
+            <section class="platform-panel bank-section">
+
+                <h3>Account Overview</h3>
+
+                <div style="padding: 14px;">
+
+                    <input type="search"
+                           id="account-search"
+                           placeholder="Search customer, account ID..."
+                           style="width: 100%;">
+
+                </div>
+
+                <div class="table-scroll">
+
+                    <table class="ops-table">
+
+                        <thead>
+                            <tr>
+                                <th>Account ID</th>
+                                <th>Customer</th>
+                                <th>Demo IBAN</th>
+                                <th>Type</th>
+                                <th>Balance</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="account-table"></tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+            <section class="platform-panel bank-section">
+
+                <h3>Banking Transaction History</h3>
+
+                <div class="table-scroll">
+
+                    <table class="ops-table">
+
+                        <thead>
+                            <tr>
+                                <th>Reference</th>
+                                <th>Date &amp; Time</th>
+                                <th>Operation</th>
+                                <th>Source</th>
+                                <th>Destination</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="transaction-table"></tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+            <section class="platform-panel bank-section">
+
+                <h3>Banking Activity Log</h3>
+
+                <div class="table-scroll">
+
+                    <table class="ops-table">
+
+                        <thead>
+                            <tr>
+                                <th>Date &amp; Time</th>
+                                <th>Activity</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="bank-log"></tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+            <p class="form-notice">
+                Educational simulation only. All balances, accounts
+                and identifiers are fictional. No real banking
+                operations are performed.
+            </p>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

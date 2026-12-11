@@ -1,0 +1,425 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Red & Blue Team | VALTHERA</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="platform.css">
+
+    <script defer src="session.js"></script>
+<script defer src="operations.js"></script>
+</head>
+
+<body class="platform-body module-operations">
+
+    <div class="platform-topbar">
+
+        <div class="head-brand">
+            <a href="dashboard.html">VALTHERA</a>
+            <span>Intelligence &amp; Financial Crime Operations</span>
+        </div>
+
+        <div class="head-tools">
+
+            <form action="dashboard.html" class="global-search">
+                <input type="search"
+                       name="q"
+                       placeholder="Search cases, transactions..."
+                       aria-label="Search records">
+            </form>
+
+            <span class="demo-tag">DEMO</span>
+            <span class="avatar">VA</span>
+            <span>Authenticated User</span>
+
+        </div>
+
+    </div>
+
+    <aside class="sidebar">
+
+        <p class="sidebar-label">WORKSPACE</p>
+
+        <nav class="platform-nav">
+<a href="dashboard.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/>
+                </svg>
+                <span>Dashboard</span>
+            </a>
+<a href="incidents.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 3 2 21h20z M12 9v5 M12 17v1"/>
+                </svg>
+                <span>Incidents</span>
+            </a>
+<a href="fraud.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 7h18v13H3z M3 11h18"/>
+                </svg>
+                <span>Fraud Detection</span>
+            </a>
+<a href="analytics.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 20V4 M3 20h18 M7 15l4-5 4 3 6-7"/>
+                </svg>
+                <span>Financial Analytics</span>
+            </a>
+<a href="audit.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M5 3h14v18H5z M8 8h8 M8 12h8 M8 16h6"/>
+                </svg>
+                <span>Audit Logs</span>
+            </a>
+<a href="banking.html">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 9 12 3l9 6 M5 10v9 M10 10v9 M14 10v9 M19 10v9 M2 21h20"/>
+                </svg>
+                <span>Digital Banking</span>
+            </a>
+<a href="operations.html" class="active" aria-current="page">
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 3 21 7v5c0 5-9 9-9 9S3 17 3 12V7z M8 12l3 3 5-6"/>
+                </svg>
+                <span>Red / Blue Team</span>
+            </a>
+<a href="risk.html">
+    <svg width="20" height="20" viewBox="0 0 24 24"
+         fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M3 3h18v18H3z M9 3v18 M15 3v18 M3 9h18 M3 15h18"/>
+    </svg>
+    <span>Risk Management</span>
+</a>
+<a href="reports.html">
+    <svg width="20" height="20" viewBox="0 0 24 24"
+         fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M5 3h10l4 4v14H5z M15 3v5h4 M8 12h8 M8 16h8"/>
+    </svg>
+    <span>Reports &amp; Export</span>
+</a>
+</nav>
+
+
+
+
+        <div class="sidebar-bottom">
+            <p class="system-status">SECURE SIMULATION</p>
+
+            <a class="exit-button" href="../index.html">
+                Logout
+            </a>
+        </div>
+
+    </aside>
+
+    <main class="platform-main">
+
+        <div class="dashboard-content">
+
+            <span class="subtitle">
+                CYBER INTELLIGENCE / SECURITY OPERATIONS
+            </span>
+
+            <h1>Red &amp; Blue Team Operations</h1>
+
+            <p class="dashboard-description">
+                Adversary simulation, threat detection and defensive response.
+            </p>
+
+            <div class="overview-grid">
+
+                <article class="overview-card">
+                    <p>Simulated Attacks</p>
+                    <h2 id="simulated-attacks">0</h2>
+                    <span>Executed lab scenarios</span>
+                </article>
+
+                <article class="overview-card">
+                    <p>Detected Threats</p>
+                    <h2 id="detected-threats">0</h2>
+                    <span>Identified security events</span>
+                </article>
+
+                <article class="overview-card">
+                    <p>Mitigated Threats</p>
+                    <h2 id="mitigated-threats">0</h2>
+                    <span>Successful defensive responses</span>
+                </article>
+
+                <article class="overview-card">
+                    <p>Detection Rate</p>
+                    <h2 id="detection-rate">0%</h2>
+                    <span>Simulation effectiveness</span>
+                </article>
+
+            </div>
+
+            <div id="operations-message"
+                 class="operations-message"
+                 role="status">
+
+                Simulation environment ready.
+
+            </div>
+
+            <div class="team-grid">
+
+                <section class="team-panel red-team">
+
+                    <div class="team-heading">
+                        <span>OFFENSIVE SECURITY</span>
+                        <h2>RED TEAM</h2>
+                        <p>Controlled adversary simulations</p>
+                    </div>
+
+                    <div class="team-content">
+
+                        <label for="attack-type">
+                            Attack Scenario
+                        </label>
+
+                        <select id="attack-type">
+                            <option value="brute-force">
+                                Brute Force
+                            </option>
+
+                            <option value="account-takeover">
+                                Account Takeover
+                            </option>
+
+                            <option value="privilege-escalation">
+                                Privilege Escalation
+                            </option>
+
+                            <option value="phishing">
+                                Phishing Simulation
+                            </option>
+
+                            <option value="financial-fraud">
+                                Financial Fraud
+                            </option>
+                        </select>
+
+                        <label for="attack-target">
+                            Simulation Target
+                        </label>
+
+                        <select id="attack-target">
+                            <option>Authentication Server</option>
+                            <option>Digital Banking System</option>
+                            <option>Administrative Portal</option>
+                            <option>Corporate Email System</option>
+                            <option>Financial Database</option>
+                        </select>
+
+                        <div class="simulation-notice">
+                            Isolated local simulation.
+                            No external network connections.
+                        </div>
+
+                        <button id="launch-attack"
+                                class="red-operation-button">
+                            Launch Simulation
+                        </button>
+
+                    </div>
+
+                </section>
+
+                <section class="team-panel blue-team">
+
+                    <div class="team-heading">
+                        <span>DEFENSIVE SECURITY</span>
+                        <h2>BLUE TEAM</h2>
+                        <p>Detection, protection and incident response</p>
+                    </div>
+
+                    <div class="team-content">
+
+                        <label class="defense-control">
+                            <input type="checkbox"
+                                   id="defense-auth"
+                                   checked>
+                            Authentication Protection
+                        </label>
+
+                        <label class="defense-control">
+                            <input type="checkbox"
+                                   id="defense-mfa"
+                                   checked>
+                            Multi-Factor Authentication
+                        </label>
+
+                        <label class="defense-control">
+                            <input type="checkbox"
+                                   id="defense-access"
+                                   checked>
+                            Access Control Monitoring
+                        </label>
+
+                        <label class="defense-control">
+                            <input type="checkbox"
+                                   id="defense-email"
+                                   checked>
+                            Email Security Filtering
+                        </label>
+
+                        <label class="defense-control">
+                            <input type="checkbox"
+                                   id="defense-fraud"
+                                   checked>
+                            Transaction Risk Monitoring
+                        </label>
+
+                        <button id="save-defenses"
+                                class="blue-operation-button">
+                            Apply Defense Configuration
+                        </button>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+            <section class="platform-panel operations-section">
+
+                <h3>Security Infrastructure</h3>
+
+                <div class="security-topology">
+
+                    <div class="topology-node">
+                        <svg viewBox="0 0 24 24">
+                            <rect x="3" y="3" width="18" height="13" rx="2"/>
+                            <path d="M8 21h8 M12 16v5"/>
+                        </svg>
+                        <strong>Client</strong>
+                        <span>Simulation source</span>
+                    </div>
+
+                    <div class="topology-arrow">→</div>
+
+                    <div class="topology-node">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12 3 21 7v5c0 5-9 9-9 9S3 17 3 12V7z"/>
+                            <path d="M8 12l3 3 5-6"/>
+                        </svg>
+                        <strong>Security Gateway</strong>
+                        <span>Access protection</span>
+                    </div>
+
+                    <div class="topology-arrow">→</div>
+
+                    <div class="topology-node">
+                        <svg viewBox="0 0 24 24">
+                            <ellipse cx="12" cy="5" rx="8" ry="3"/>
+                            <path d="M4 5v14c0 4 16 4 16 0V5 M4 12c0 4 16 4 16 0"/>
+                        </svg>
+                        <strong>Banking System</strong>
+                        <span>Protected resources</span>
+                    </div>
+
+                    <div class="topology-arrow">→</div>
+
+                    <div class="topology-node">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M3 20h18 M5 17v-6 M10 17V4 M15 17V8 M20 17v-4"/>
+                        </svg>
+                        <strong>SOC Monitor</strong>
+                        <span>Detection and response</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="platform-panel operations-section">
+
+                <h3>Security Simulation History</h3>
+
+                <div class="operations-filter">
+
+                    <input type="search"
+                           id="simulation-search"
+                           placeholder="Search scenario, target, severity...">
+
+                    <select id="simulation-filter">
+                        <option value="">All Results</option>
+                        <option value="MITIGATED">Mitigated</option>
+                        <option value="DETECTED">Detected</option>
+                        <option value="UNDETECTED">Undetected</option>
+                    </select>
+
+                </div>
+
+                <div class="table-scroll">
+
+                    <table class="ops-table">
+
+                        <thead>
+                            <tr>
+                                <th>Reference</th>
+                                <th>Date &amp; Time</th>
+                                <th>Scenario</th>
+                                <th>Target</th>
+                                <th>Severity</th>
+                                <th>Result</th>
+                                <th>Incident</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="simulation-history"></tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+            <section class="platform-panel operations-section">
+
+                <h3>Security Activity Log</h3>
+
+                <div class="table-scroll">
+
+                    <table class="ops-table">
+
+                        <thead>
+                            <tr>
+                                <th>Date &amp; Time</th>
+                                <th>Team</th>
+                                <th>Activity</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="security-activity"></tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+            <p class="form-notice">
+                Educational simulation only. All attack and defense
+                results are generated locally using predefined rules.
+                No real attacks or security scans are performed.
+            </p>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

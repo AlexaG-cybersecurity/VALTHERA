@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incidents | VALTHERA</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="platform.css">
+    <script defer src="session.js"></script>
+<script defer src="incidents.js"></script>
+    <script defer src="workspace.js"></script>
+</head>
+<body class="platform-body module-incidents">
+
+<div class="platform-topbar">
+    <div class="head-brand">
+        <a href="dashboard.html">VALTHERA</a>
+        <span>Intelligence &amp; Financial Crime Operations</span>
+    </div>
+
+    <div class="head-tools">
+        <form action="dashboard.html" class="global-search">
+            <input aria-label="Search records" name="q"
+                   placeholder="Search cases, transactions..."
+                   type="search">
+        </form>
+        <span class="demo-tag">DEMO</span>
+        <span class="avatar">VA</span>
+        <span>Authenticated User</span>
+    </div>
+</div>
+
+<aside class="sidebar">
+    <p class="sidebar-label">WORKSPACE</p>
+
+    <nav class="platform-nav">
+<a href="dashboard.html">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/>
+            </svg>
+            <span>Dashboard</span>
+        </a>
+<a href="incidents.html" class="active" aria-current="page">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 3 2 21h20z M12 9v5 M12 17v1"/>
+            </svg>
+            <span>Incidents</span>
+        </a>
+<a href="fraud.html">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 7h18v13H3z M3 11h18"/>
+            </svg>
+            <span>Fraud Detection</span>
+        </a>
+<a href="analytics.html">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 20V4 M3 20h18 M7 15l4-5 4 3 6-7"/>
+            </svg>
+            <span>Financial Analytics</span>
+        </a>
+<a href="audit.html">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M5 3h14v18H5z M8 8h8 M8 12h8 M8 16h6"/>
+            </svg>
+            <span>Audit Logs</span>
+        </a>
+<a href="banking.html">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 9 12 3l9 6 M5 10v9 M10 10v9 M14 10v9 M19 10v9 M2 21h20"/>
+            </svg>
+            <span>Digital Banking</span>
+        </a>
+<a href="operations.html">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 3 21 7v5c0 5-9 9-9 9S3 17 3 12V7z M8 12l3 3 5-6"/>
+            </svg>
+            <span>Red / Blue Team</span>
+        </a>
+<a href="risk.html">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 3h18v18H3z M9 3v18 M15 3v18 M3 9h18 M3 15h18"/>
+            </svg>
+            <span>Risk Management</span>
+        </a>
+<a href="reports.html">
+    <svg width="20" height="20" viewBox="0 0 24 24"
+         fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M5 3h10l4 4v14H5z M15 3v5h4 M8 12h8 M8 16h8"/>
+    </svg>
+    <span>Reports &amp; Export</span>
+</a>
+</nav>
+
+
+
+
+    <div class="sidebar-bottom">
+        <p class="system-status">SECURE SIMULATION</p>
+        <a class="exit-button" href="../index.html">Logout</a>
+    </div>
+</aside>
+
+<main class="platform-main">
+    <div class="dashboard-content">
+
+        <span class="subtitle">CYBER DEFENSE CENTER</span>
+        <h1>Incident Management</h1>
+
+        <p class="dashboard-description">
+            Detect, investigate, verify and resolve cybersecurity incidents.
+        </p>
+
+        <div class="overview-grid">
+
+            <article class="overview-card">
+                <div class="metric-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 3 2 21h20z M12 9v5 M12 17v1"/>
+                    </svg>
+                </div>
+                <p>Active Incidents</p>
+                <h2 id="active-count">0</h2>
+            </article>
+
+            <article class="overview-card">
+                <div class="metric-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M3 7h18v13H3z M3 11h18"/>
+                    </svg>
+                </div>
+                <p>Critical Incidents</p>
+                <h2 class="critical" id="critical-count">0</h2>
+            </article>
+
+            <article class="overview-card">
+                <div class="metric-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M3 9 12 3l9 6 M5 10v9 M10 10v9 M14 10v9 M19 10v9 M2 21h20"/>
+                    </svg>
+                </div>
+                <p>Pending Approval</p>
+                <h2 class="medium" id="pending-count">0</h2>
+            </article>
+
+            <article class="overview-card">
+                <div class="metric-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 3 21 7v5c0 5-9 9-9 9S3 17 3 12V7z M8 12l3 3 5-6"/>
+                    </svg>
+                </div>
+                <p>Resolved Incidents</p>
+                <h2 class="low" id="resolved-count">0</h2>
+            </article>
+
+        </div>
+
+        <div class="ops-grid work-grid case-workspace">
+
+            <div class="case-column">
+
+                <div class="platform-panel role-panel">
+                    <h3>Employee Access Control</h3>
+
+                    <label for="current-role">
+                        Authenticated Employee Role
+                    </label>
+
+                    <select class="platform-input" id="current-role">
+                        <option value="junior">Junior Analyst</option>
+                        <option value="senior">Senior Analyst</option>
+                        <option value="manager">Security Manager</option>
+                        <option value="ciso">CISO</option>
+                        <option value="auditor">Independent Auditor</option>
+                    </select>
+
+                    <p id="role-description"></p>
+                </div>
+
+                <div class="platform-panel entry-panel">
+
+                    <h3>Register New Incident</h3>
+
+                    <form class="incident-form" id="incident-form">
+
+                        <label for="incident-title">Incident Title</label>
+
+                        <input class="platform-input"
+                               id="incident-title"
+                               placeholder="Describe the security incident"
+                               required type="text">
+
+                        <label for="incident-severity">Severity Level</label>
+
+                        <select class="platform-input" id="incident-severity">
+                            <option value="LOW">Low</option>
+                            <option value="MEDIUM">Medium</option>
+                            <option value="HIGH">High</option>
+                            <option value="CRITICAL">Critical</option>
+                        </select>
+
+                        <label for="incident-department">Department</label>
+
+                        <select class="platform-input" id="incident-department">
+                            <option>Cyber Defense</option>
+                            <option>Financial Security</option>
+                            <option>Access Control</option>
+                            <option>Threat Intelligence</option>
+                        </select>
+
+                        <label for="incident-description">
+                            Incident Description
+                        </label>
+
+                        <textarea class="platform-input"
+                                  id="incident-description"
+                                  required rows="4"></textarea>
+
+                        <button class="primary-button" type="submit">
+                            Register Incident
+                        </button>
+
+                        <p id="incident-status" role="status"></p>
+
+                    </form>
+                </div>
+
+            </div>
+
+            <div class="case-column">
+
+                <div class="platform-panel records-panel">
+
+                    <div class="queue-tools">
+                        <label>
+                            Search records
+                            <input class="platform-input record-search"
+                                   placeholder="Search ID, status, description"
+                                   type="search">
+                        </label>
+                    </div>
+
+                    <h3>Registered Incidents</h3>
+
+                    <div id="incident-list">
+                        <p>No incidents registered yet.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="platform-panel log-panel">
+                <h3>Incident Activity Log</h3>
+                <div id="incident-audit">
+                    <p>No activity recorded yet.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="form-notice">
+            Educational simulation only.
+            Employee permissions are enforced by the server.
+            Use fictional incident data.
+        </p>
+
+    </div>
+</main>
+
+</body>
+</html>

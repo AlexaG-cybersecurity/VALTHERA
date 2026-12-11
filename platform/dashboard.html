@@ -1,0 +1,537 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | VALTHERA</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="platform.css">
+    <script defer src="session.js"></script>
+<script defer src="dashboard.js"></script>
+</head>
+
+<body class="platform-body module-dashboard">
+
+<div class="platform-topbar">
+
+    <div class="head-brand">
+        <a href="dashboard.html">VALTHERA</a>
+        <span>Intelligence &amp; Financial Crime Operations</span>
+    </div>
+
+    <div class="head-tools">
+        <form action="dashboard.html" class="global-search">
+            <input type="search" name="q"
+                   aria-label="Search records"
+                   placeholder="Search cases, transactions...">
+        </form>
+
+        <span class="demo-tag">DEMO</span>
+        <span class="avatar">VA</span>
+        <span>Authenticated User</span>
+    </div>
+
+</div>
+
+<aside class="sidebar">
+
+    <p class="sidebar-label">WORKSPACE</p>
+
+    <nav class="platform-nav">
+<a href="dashboard.html" class="active" aria-current="page">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 3h7v7H3z M14 3h7v7H14z M3 14h7v7H3z M14 14h7v7H14z"/>
+            </svg>
+            <span>Dashboard</span>
+        </a>
+<a href="incidents.html">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 3 2 21h20z M12 9v5 M12 17v1"/>
+            </svg>
+            <span>Incidents</span>
+        </a>
+<a href="fraud.html">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 7h18v13H3z M3 11h18"/>
+            </svg>
+            <span>Fraud Detection</span>
+        </a>
+<a href="analytics.html">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 20V4 M3 20h18 M7 15l4-5 4 3 6-7"/>
+            </svg>
+            <span>Financial Analytics</span>
+        </a>
+<a href="audit.html">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M5 3h14v18H5z M8 8h8 M8 12h8 M8 16h6"/>
+            </svg>
+            <span>Audit Logs</span>
+        </a>
+<a href="banking.html">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 9 12 3l9 6 M5 10v9 M10 10v9 M14 10v9 M19 10v9 M2 21h20"/>
+            </svg>
+            <span>Digital Banking</span>
+        </a>
+<a href="operations.html">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 3 21 7v5c0 5-9 9-9 9S3 17 3 12V7z M8 12l3 3 5-6"/>
+            </svg>
+            <span>Red / Blue Team</span>
+        </a>
+<a href="risk.html">
+            <svg width="20" height="20" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 3h18v18H3z M9 3v18 M15 3v18 M3 9h18 M3 15h18"/>
+            </svg>
+            <span>Risk Management</span>
+        </a>
+<a href="reports.html">
+    <svg width="20" height="20" viewBox="0 0 24 24"
+         fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M5 3h10l4 4v14H5z M15 3v5h4 M8 12h8 M8 16h8"/>
+    </svg>
+    <span>Reports &amp; Export</span>
+</a>
+</nav>
+
+
+
+
+    <div class="sidebar-bottom">
+        <p class="system-status">SECURE SIMULATION</p>
+        <a class="exit-button" href="../index.html">Logout</a>
+    </div>
+
+</aside>
+
+<main class="platform-main">
+
+    <div class="dashboard-content">
+
+        <div class="page-heading">
+
+            <div>
+                <span class="subtitle">OPERATIONS CENTER</span>
+                <h1>Security &amp; Financial Crime Dashboard</h1>
+            </div>
+
+            <span class="period">Server simulation · All records</span>
+
+        </div>
+
+        <div class="overview-grid executive-metrics">
+
+            <article class="overview-card danger-tile">
+                <div class="metric-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 3 2 21h20z M12 9v5 M12 17v1"/>
+                    </svg>
+                </div>
+                <p>Active Incidents</p>
+                <h2 id="dashboard-active">0</h2>
+                <span>Require investigation</span>
+            </article>
+
+            <article class="overview-card">
+                <div class="metric-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M3 7h18v13H3z M3 11h18"/>
+                    </svg>
+                </div>
+                <p>Flagged Transactions</p>
+                <h2 id="dashboard-flagged">0</h2>
+                <span>Recorded risk events</span>
+            </article>
+
+            <article class="overview-card">
+                <div class="metric-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M3 9 12 3l9 6 M5 10v9 M10 10v9 M14 10v9 M19 10v9 M2 21h20"/>
+                    </svg>
+                </div>
+                <p>Blocked Amount</p>
+                <h2 id="dashboard-exposure">€0</h2>
+                <span>Currently blocked</span>
+            </article>
+
+            <article class="overview-card success-tile">
+                <div class="metric-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 3 21 7v5c0 5-9 9-9 9S3 17 3 12V7z M8 12l3 3 5-6"/>
+                    </svg>
+                </div>
+                <p>Resolved Cases</p>
+                <h2 id="dashboard-resolved">0</h2>
+                <span>Completed investigations</span>
+            </article>
+
+        </div>
+
+        <div class="executive-row">
+
+            <section class="platform-panel">
+
+                <h3>
+                    Incident Queue
+                    <a href="incidents.html">View All →</a>
+                </h3>
+
+                <div class="table-scroll">
+                    <table class="ops-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Type</th>
+                                <th>Severity</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="queue"></tbody>
+                    </table>
+                </div>
+
+            </section>
+
+            <section class="platform-panel">
+
+                <h3>Incident Severity Overview</h3>
+
+                <div class="risk-layout">
+
+                    <div class="donut" id="severity-chart">
+                        <span id="severity-total">0</span>
+                    </div>
+
+                    <div class="risk-legend" id="severity-legend"></div>
+
+                </div>
+
+            </section>
+
+            <section class="platform-panel">
+
+                <h3>Financial Exposure</h3>
+
+                <div id="exposure-list"></div>
+
+            </section>
+
+        </div>
+
+        <div class="executive-bottom">
+
+            <section class="platform-panel">
+
+                <h3>
+                    Recent Flagged Transactions
+                    <a href="fraud.html">View Details →</a>
+                </h3>
+
+                <div class="table-scroll">
+                    <table class="ops-table">
+                        <thead>
+                            <tr>
+                                <th>Date &amp; Time</th>
+                                <th>Customer</th>
+                                <th>Amount</th>
+                                <th>Risk</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="recent-transactions"></tbody>
+                    </table>
+                </div>
+
+            </section>
+
+            <section class="platform-panel">
+
+                <h3>
+                    Audit Activity Log
+                    <a href="audit.html">View All →</a>
+                </h3>
+
+                <div class="table-scroll">
+                    <table class="ops-table">
+                        <thead>
+                            <tr>
+                                <th>Date &amp; Time</th>
+                                <th>Role</th>
+                                <th>Module</th>
+                                <th>Details</th>
+                            </tr>
+                        </thead>
+                        <tbody id="audit-rows"></tbody>
+                    </table>
+                </div>
+
+            </section>
+
+        </div>
+
+        <div class="executive-bottom" style="margin-top:16px">
+
+            <section class="platform-panel">
+
+                <h3>
+                    Banking Overview
+                    <a href="banking.html">View All →</a>
+                </h3>
+
+                <div id="bank-overview"></div>
+
+            </section>
+
+            <section class="platform-panel">
+
+                <h3>
+                    Security Operations
+                    <a href="operations.html">View All →</a>
+                </h3>
+
+                <div id="security-overview"></div>
+
+                <div style="padding:12px 16px">
+
+                    <div id="detection-bar"
+                         role="progressbar"
+                         aria-label="Detection rate"
+                         aria-valuemin="0"
+                         aria-valuemax="100"
+                         style="height:8px;
+                                background:#414548;
+                                border-radius:4px;
+                                overflow:hidden">
+
+                        <div id="detection-fill"
+                             style="height:100%;
+                                    width:0;
+                                    background:#71bf96">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <div class="executive-bottom" style="margin-top:16px">
+
+            <section class="platform-panel">
+
+                <h3>
+                    Recent Banking Operations
+                    <a href="banking.html">View All →</a>
+                </h3>
+
+                <div class="table-scroll">
+                    <table class="ops-table">
+                        <thead>
+                            <tr>
+                                <th>Reference</th>
+                                <th>Operation</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="recent-banking"></tbody>
+                    </table>
+                </div>
+
+            </section>
+
+            <section class="platform-panel">
+
+                <h3>
+                    Recent Security Simulations
+                    <a href="operations.html">View All →</a>
+                </h3>
+
+                <div class="table-scroll">
+                    <table class="ops-table">
+                        <thead>
+                            <tr>
+                                <th>Reference</th>
+                                <th>Scenario</th>
+                                <th>Severity</th>
+                                <th>Result</th>
+                            </tr>
+                        </thead>
+                        <tbody id="recent-simulations"></tbody>
+                    </table>
+                </div>
+
+            </section>
+
+        </div>
+
+        <div style="margin:30px 0 16px">
+
+            <span class="subtitle">
+                GOVERNANCE / RISK &amp; COMPLIANCE
+            </span>
+
+            <h2 style="margin-top:10px">
+                Enterprise Risk Intelligence
+            </h2>
+
+        </div>
+
+        <div class="overview-grid executive-metrics">
+
+            <article class="overview-card">
+                <p>Identified Risks</p>
+                <h2 id="dashboard-risks">0</h2>
+                <span>Enterprise risk register</span>
+            </article>
+
+            <article class="overview-card danger-tile">
+                <p>Critical Risks</p>
+                <h2 id="dashboard-critical-risks">0</h2>
+                <span>Current critical exposure</span>
+            </article>
+
+            <article class="overview-card success-tile">
+                <p>Mitigated Risks</p>
+                <h2 id="dashboard-mitigated-risks">0</h2>
+                <span>Implemented risk treatments</span>
+            </article>
+
+            <article class="overview-card">
+                <p>Risk Exposure</p>
+                <h2 id="dashboard-risk-level">NONE</h2>
+                <span>Highest current risk rating</span>
+            </article>
+
+        </div>
+
+        <div class="executive-bottom" style="margin-top:16px">
+
+            <section class="platform-panel">
+
+                <h3>
+                    Enterprise Risk Distribution
+                    <a href="risk.html">View All →</a>
+                </h3>
+
+                <div class="risk-layout">
+
+                    <div class="donut" id="enterprise-risk-chart">
+                        <span id="enterprise-risk-total">0</span>
+                    </div>
+
+                    <div class="risk-legend"
+                         id="enterprise-risk-legend">
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="platform-panel">
+
+                <h3>
+                    Security Budget Allocation
+                    <a href="risk.html">Manage →</a>
+                </h3>
+
+                <div id="dashboard-budget"></div>
+
+                <div style="padding:12px 16px">
+
+                    <div id="risk-budget-bar"
+                         role="progressbar"
+                         aria-label="Budget allocation"
+                         aria-valuemin="0"
+                         aria-valuemax="100"
+                         style="height:9px;
+                                background:#414548;
+                                border-radius:5px;
+                                overflow:hidden">
+
+                        <div id="risk-budget-fill"
+                             style="height:100%;
+                                    width:0;
+                                    background:#801d32">
+                        </div>
+
+                    </div>
+
+                    <p id="dashboard-budget-percent"
+                       style="font-size:12px;
+                              color:#a6a6a6;
+                              margin-top:10px">
+                        0% allocated
+                    </p>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <section class="platform-panel" style="margin-top:16px">
+
+            <h3>
+                Priority Risk Register
+                <a href="risk.html">View All →</a>
+            </h3>
+
+            <div class="table-scroll">
+
+                <table class="ops-table">
+
+                    <thead>
+                        <tr>
+                            <th>Reference</th>
+                            <th>Risk</th>
+                            <th>Owner</th>
+                            <th>Inherent Score</th>
+                            <th>Current Score</th>
+                            <th>Level</th>
+                            <th>Status</th>
+                            <th>Linked Incident</th>
+                            <th>Planned Cost</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="dashboard-risk-register"></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <p id="dashboard-storage-status"
+           role="status"
+           class="form-notice">
+        </p>
+
+        <p class="form-notice">
+            Educational simulation · All records are fictional.
+            No real financial operations.
+        </p>
+
+    </div>
+
+</main>
+
+</body>
+</html>

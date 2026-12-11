@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 180 170">
+
+    <path d="M90 10 L155 40 L144 108
+             L90 155 L36 108 L25 40 Z"
+          fill="#141B29"
+          stroke="#BD263D"
+          stroke-width="2"/>
+
+    <path d="M46 42 L69 42 L90 105
+             L111 42 L134 42 L90 135 Z"
+          fill="#E34B61"/>
+
+    <path d="M90 10 V30
+             M25 40 L43 52
+             M155 40 L137 52"
+          stroke="#BD263D"
+          stroke-width="2"/>
+
+</svg>
