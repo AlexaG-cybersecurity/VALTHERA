@@ -15,4 +15,4 @@ ENV NODE_ENV=production
 
 EXPOSE 3000
 
-CMD ["sh", "-c", "node services/cloud-init.js && exec node server.js"]
+CMD ["sh", "-c", "node services/cloud-init.js && node services/cloud-demo.js && exec node server.js"]

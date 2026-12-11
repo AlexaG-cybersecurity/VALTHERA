@@ -106,6 +106,9 @@ function authenticate(req, res, next) {
 
         delete user.password_hash;
 
+        if (user.email === "demo@valthera.test" && !["GET", "HEAD"].includes(req.method)) {
+            return res.status(403).json({success:false,message:"Portfolio viewer is read-only."});
+        }
         req.user = user;
 
         next();
